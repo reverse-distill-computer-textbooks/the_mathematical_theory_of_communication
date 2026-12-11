@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" role="img" aria-labelledby="title desc">
+<title id="title">Delivery, interpretation and action</title><desc id="desc">Three steps have different success criteria: recover the symbols, understand the message, and act.</desc>
+<defs><marker id="a" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3" viewBox="0 0 7 6"><path d="M0 0L7 3L0 6Z" fill="#243b64"/></marker></defs>
+<rect width="640" height="140" rx="12" fill="#eef5fd"/>
+<g fill="#fff" stroke="#243b64" stroke-width="2"><rect x="24" y="39" width="165" height="55" rx="8"/><rect x="237" y="39" width="165" height="55" rx="8"/><rect x="450" y="39" width="165" height="55" rx="8"/></g>
+<g stroke="#243b64" stroke-width="2" marker-end="url(#a)"><path d="M189 67h46"/><path d="M402 67h46"/></g>
+<g fill="#142844" font-family="sans-serif" text-anchor="middle" font-size="15"><text x="106" y="73">Deliver symbols</text><text x="319" y="73">Interpret message</text><text x="533" y="73">Decide and act</text><text x="106" y="116">technical</text><text x="319" y="116">semantic</text><text x="533" y="116">effectiveness</text></g>
+</svg>

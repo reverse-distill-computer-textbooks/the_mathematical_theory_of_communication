@@ -1,0 +1,15 @@
+# Shannon Part IV · The limits of continuous channels
+
+These notes follow §§24–26 of Shannon’s contribution to the 1949 Illinois Press volume. The same boundaries appear in the [MIT-hosted corrected rendering of the 1948 paper](https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf).
+
+## 24 Optimize information transfer over input ensembles
+
+A continuous channel has a distribution of outputs conditional on its input. Its capacity is the greatest achievable information rate allowed by the channel law and its input constraints. Think in terms of mutual information rather than the differential entropy of the received amplitude alone. For example, in one real use of an additive Gaussian channel with independent noise variance 1 and Gaussian input variance 3, the output variance is 4. The noise and output are Gaussian, so subtracting the noise entropy from the output entropy gives ½ log₂(4/1)=1 bit per use. This result does not depend on a change of measurement units: scaling input and output scales both entropy terms by the same additive constant. **Check:** Does doubling the physical signal strength while holding noise fixed amount to changing units? No. It changes the signal-to-noise ratio, which changes the optimization.
+
+## 25 Use mean power and bandwidth to set a rate ceiling
+
+For a band-limited white Gaussian noise channel with average signal power P, in-band noise power N, and bandwidth B, capacity is B log₂(1+P/N) bits per second. Each second provides 2B real degrees of freedom in this convention; each contributes half the logarithm. With B=3,000 Hz and P/N=7, the limit is 9,000 bits/s. An 8,000-bit/s target is below that ideal limit, but there is no promise that a given finite block length, modulation, or latency budget attains it. The Gaussian choice matters because it attains the maximum differential entropy at fixed variance. An arbitrary independent noise distribution with the same power need not yield the same capacity. **Check:** If bandwidth doubles and white noise power doubles while signal power stays fixed, does capacity double? No. The multiplier outside the logarithm doubles, but the ratio inside falls.
+
+## 26 Keep instantaneous and average constraints separate
+
+A bound on peak instantaneous power constrains every allowed transmitted waveform, not just the average of the energy it uses. This matters when a transmitter has a hard output limit. As a simpler real scalar analogue, suppose noise has variance 1 and the permitted sample amplitudes satisfy |x|≤2. Then average x² is at most 4, so the average-power Gaussian formula provides an upper bound of ½ log₂(5)≈1.16 bits per real use. It is not the exact answer for the peak-limited model: an untruncated Gaussian with variance 4 necessarily assigns probability to forbidden amplitudes. A finite constellation such as {−2,2} obeys the scalar bound but its information rate can never exceed one bit per use. **Check:** Does bounding every sample of a continuous waveform automatically bound every instant? No. Interpolated waveforms may peak between samples unless waveform construction also gives an appropriate bound.

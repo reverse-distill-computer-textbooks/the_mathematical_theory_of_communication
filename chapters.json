@@ -1,0 +1,57 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/weaver.md",
+    "title": "Warren Weaver · Communication at three levels",
+    "part": "Warren Weaver"
+  },
+  {
+    "file": "chapters/shannon-intro.md",
+    "title": "Shannon · Introduction",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/shannon-1.md",
+    "title": "Shannon · Part I: Discrete communication without noise",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/shannon-2.md",
+    "title": "Shannon Part II · Discrete communication with noise",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/shannon-3.md",
+    "title": "Part III · Mathematical tools for continuous signals",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/shannon-4.md",
+    "title": "Shannon Part IV · The limits of continuous channels",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/shannon-5.md",
+    "title": "Shannon Part V · How much information fidelity requires",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/shannon-appendices.md",
+    "title": "Shannon’s seven proof supplements",
+    "part": "Claude E. Shannon"
+  },
+  {
+    "file": "chapters/lab-interval-code.md",
+    "title": "Lab · A better compressor can miss the edge cases",
+    "part": "Modern labs"
+  },
+  {
+    "file": "chapters/lab-repetition.md",
+    "title": "Lab · Repetition is not capacity-achieving",
+    "part": "Modern labs"
+  }
+]
